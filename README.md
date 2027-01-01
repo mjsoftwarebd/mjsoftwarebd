@@ -1,16 +1,21 @@
-## Hi there 👋
+# MJ Software BD
 
-<!--
-**mjsoftwarebd/mjsoftwarebd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building Droporbit — fast file sharing for Android & Windows. Same Wi-Fi free, Remote across networks.
 
-Here are some ideas to get you started:
+Based in Bangladesh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Droporbit
+
+Droporbit lets you send files between Android and Windows devices. On the same Wi-Fi, transfers go directly between devices and are free. With Remote, you can share across different networks after pairing once. Link Share also lets you send an expiring download link that anyone can open, with no app needed.
+
+- Website: https://droporbit.pages.dev/
+- Download for Android: https://droporbit.pages.dev/download/android
+- Download for Windows: https://droporbit.pages.dev/download/windows
+
+## Also building
+
+ClearSpace — another project from MJ Software BD.
+
+## Support
+
+For questions or support, email [droporbit.support@gmail.com](mailto:droporbit.support@gmail.com).
